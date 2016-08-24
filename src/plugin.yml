@@ -1,0 +1,5 @@
+name: FrameLib
+version: 1.8
+authors: [CCBlueX]
+
+main: net.ccbluex.framelib.FrameLib
